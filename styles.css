@@ -1,0 +1,12 @@
+body{
+  text-align: center;
+
+}
+
+table{
+  box-shadow: 10px 10px 10px;
+}
+#break{
+  background-color: darkblue;
+  color: aliceblue;
+}
